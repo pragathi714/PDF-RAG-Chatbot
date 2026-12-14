@@ -77,9 +77,6 @@ streamlit run app.py
 
 ## Author
 
-**Pragathi Allam**
-## Author
-
 Pragathi Allam
 
 B.Tech Graduate | Python Developer | Generative AI & Agentic AI Enthusiast

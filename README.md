@@ -76,4 +76,10 @@ streamlit run app.py
 - Chat history and clear chat option
 
 ## Author
-Developed as a Python and Generative AI project.
+
+**Pragathi Allam**
+## Author
+
+Pragathi Allam
+
+B.Tech Graduate | Python Developer | Generative AI & Agentic AI Enthusiast

@@ -13,7 +13,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 file_path = os.path.join(
     BASE_DIR,
     "documents",
-    "Python_interview_questions_freshers.pdf"
+    "rag_chatbot_sample.pdf"
 )
 
 print("File exists:", os.path.exists(file_path))
